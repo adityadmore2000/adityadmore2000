@@ -84,7 +84,7 @@ I’m especially interested in how these systems behave when:
 
 ## 📫 Connect
 
-- 🌐 Portfolio: https://ai-engineer-portfolio-sigma-brown.vercel.app/  
+- 🌐 Portfolio: [https://ai-engineer-portfolio-sigma-brown.vercel.app/](https://ai-engineer-portfolio-sigma-brown.vercel.app/?utm_source=github&utm_medium=profile&utm_campaign=job-search&utm_content=portfolio-link)  
 - 💼 LinkedIn: *https://www.linkedin.com/in/adityamore2k/*  
 - 🐙 GitHub: *http://github.com/adityadmore2000*  
 
