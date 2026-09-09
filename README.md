@@ -1,95 +1,187 @@
-# 👋 Hi, I’m Aditya More
+# 👋 Hi, I'm Aditya More
 
-I’m an AI Systems Engineer focused on building **real-time, production-grade AI systems** — especially around LLM workflows, structured intelligence, and stateful applications.
+I'm an **AI Systems Engineer** focused on building **production-oriented AI systems**, particularly around agentic workflows, multimodal AI, and real-time applications.
 
-My core interest lies in systems where **intelligence is not just generated, but controlled, structured, and made reliable under real-world constraints**.
+I enjoy taking an ambiguous idea, understanding the underlying problem, breaking it into systems and components, evaluating the trade-offs, and turning it into something that actually works.
 
-I also document how I think about systems and how I build **stable, safe, and production-ready AI infrastructure** — including architecture decisions, failure modes, and design tradeoffs.
-
----
-
-## 🧠 What I Build
-
-I work across the full stack of modern AI systems:
-
-- 🧾 Stateful AI applications with structured lifecycle management and conversational interfaces  
-- 🧠 LLM-based systems for reasoning, structuring, and controllable information extraction  
-- ⚙️ Low-latency AI workflows designed for reliability and real-world usage constraints  
-
-My focus is not just building AI features — but building **systems that remain predictable, debuggable, and controllable even when inputs are ambiguous**.
+My focus is not just on using AI models, but on **how AI fits into a reliable, controllable, and well-engineered system**.
 
 ---
 
-## 🚀 Key Projects
+## 🚀 What I Build
 
-### 📊 job_tracker
-A local-first AI-ready job application tracking system with structured state management and conversational CRUD support.
+I work across areas such as:
 
-It turns job searching into a **stateful, queryable system instead of scattered manual tracking**.
+* 🤖 Agentic AI & LLM-based applications
+* 🎙️ Real-time AI and voice interactions
+* 👁️ Multimodal AI / Vision-Language Models
+* ⚙️ AI workflows and orchestration
+* 🧠 Structured information extraction and reasoning
+* 🔄 Stateful applications and lifecycle-driven systems
+* 🐳 Production-oriented deployment and infrastructure
 
-**Focus areas:**
-- State machines for application lifecycle
-- Natural language → structured CRUD operations
-- Workflow tracking and observability
-
----
-
-### 📄 resume_tailoring
-A system that represents my resume in a **structured, modular format**, allowing fine-grained control over what gets highlighted based on a given job description.
-
-Instead of rewriting resumes blindly, it enables **intent-driven selection of relevant projects and experiences from a structured internal representation**.
-
-**Focus areas:**
-- Structured resume modeling
-- JD-based matching and ranking
-- Controllable information selection using LLMs
-- Explainable filtering of projects/skills
+I'm particularly interested in the engineering problems that appear **after the initial AI demo works** — reliability, failure handling, observability, controllability, and system design.
 
 ---
 
-## 🌐 Portfolio
+# 🔥 Featured Projects
 
-👉 [Portfolio Link](https://ai-engineer-portfolio-sigma-brown.vercel.app/?utm_source=github&utm_medium=profile&utm_campaign=job-search&utm_content=portfolio-link)
+## 🎙️ SkillViewer — Agentic AI Interview Platform
 
-I’ll be expanding this portfolio with breakdowns of how I think about systems and how I design **stable, safe, and production-ready AI systems** over time.
+**A platform for building customizable AI interviewers from natural-language requirements and conducting interviews through real-time conversation.**
+
+SkillViewer allows a user to describe what they want to assess — including the skill, evaluation criteria, and interview requirements — and turns that specification into an executable AI interviewer.
+
+The interviewer then conducts the assessment through a real-time conversational interface.
+
+### The idea
+
+Instead of giving every candidate the same predefined interviewer, the system allows users to **define and customize the interviewer itself**.
+
+The workflow looks roughly like:
+
+```text
+User Requirements
+       ↓
+Structured Interview Specification
+       ↓
+Interview Skill
+       ↓
+AI Interviewer
+       ↓
+Real-time Interview
+       ↓
+Evaluation
+```
+
+The interesting engineering challenge wasn't simply building a voice agent.
+
+It was figuring out **how to represent an interviewer's behavior as a structured system that an agent can reliably execute.**
+
+### Engineering focus
+
+* Agentic AI
+* Structured LLM workflows
+* Natural language → structured specifications
+* Real-time voice interaction
+* Stateful workflows
+* Agent orchestration
+* System design and architecture
+* Reliability and controllability
+
+🔗 **[Explore SkillViewer →](https://ai-engineer-portfolio-sigma-brown.vercel.app/projects/skillviewer)**
 
 ---
 
-## ⚙️ System Design Philosophy
+## 🎥 Video Captioning Agent — Multimodal AI Pipeline
 
-I like building systems that are:
+**A multimodal AI pipeline that analyzes videos and generates captions in multiple styles without requiring manual video review.**
 
-- 🧩 **Stateful** — every interaction has memory and lifecycle awareness  
-- ⚡ **Reliable** — designed to behave predictably under real-world conditions  
-- 🤖 **AI-native** — LLMs are embedded into system design, not bolted on  
-- 🔁 **Composable** — systems that can evolve into workflows and agents  
-- 🛡️ **Controlled** — outputs are structured, observable, and debuggable  
+The system processes a video through multiple stages, first understanding its contents and then generating captions from that understanding.
 
-I’m especially interested in how these systems behave when:
-- inputs are ambiguous  
-- context is incomplete  
-- decisions must be explainable  
-- and failures are expected, not rare  
+Rather than allowing a vision-language model to directly produce the final caption, the system introduces a structured intermediate representation:
+
+```text
+Video
+  ↓
+Video Understanding
+  ↓
+Canonical Video Report
+  ↓
+Caption Generation
+  ↓
+Multiple Caption Styles
+```
+
+The **Canonical Video Report (CVR)** acts as a boundary between video understanding and language generation.
+
+This separation makes the system easier to reason about, debug, evaluate, and extend.
+
+### Built around real-world constraints
+
+The pipeline was designed with practical constraints around:
+
+* Runtime
+* Model resource requirements
+* Docker image size
+* Batch processing
+* Concurrent execution
+* Failure isolation
+* Data integrity
+
+Individual failures are handled without bringing down the entire pipeline, while different stages remain independently testable and observable.
+
+### Engineering focus
+
+* Vision-Language Models
+* Multimodal AI
+* Pipeline architecture
+* Structured intermediate representations
+* Failure isolation
+* Concurrent processing
+* Testing and reliability
+* Dockerized deployment
+* AI workflow design
+
+🔗 **[Explore Video Captioning Agent →](https://ai-engineer-portfolio-sigma-brown.vercel.app/projects/video-captioning-agent)**
 
 ---
 
-## 📌 What I’m Exploring Next
+# 🧠 How I Approach Engineering
 
-- Memory-driven AI systems  
-- Structured LLM reasoning pipelines  
-- Multi-step agent orchestration  
-- Separation of generation, control, and execution in AI systems  
+When I encounter an interesting system, I don't just think about how to use it.
+
+I tend to ask:
+
+**How does it work?**
+
+**Why was it designed this way?**
+
+**What are the constraints?**
+
+**What would I change if I built it myself?**
+
+That curiosity shapes how I approach projects.
+
+Before implementing, I prefer to understand the relevant concepts, decompose the problem, explore possible architectures, and evaluate them against the actual constraints.
+
+Then I build, test, observe the behavior, and iterate.
+
+I'm particularly interested in systems where:
+
+* inputs can be ambiguous
+* failures are expected
+* AI behavior needs to be controlled
+* system state matters
+* decisions need to be observable
+* individual components need to evolve independently
 
 ---
 
-## 📫 Connect
+# 🌐 Portfolio
 
-- 🌐 Portfolio: [Portfolio Link](https://ai-engineer-portfolio-sigma-brown.vercel.app/?utm_source=github&utm_medium=profile&utm_campaign=job-search&utm_content=portfolio-link)  
-- 💼 LinkedIn: *https://www.linkedin.com/in/adityamore2k/*  
-- 🐙 GitHub: *http://github.com/adityadmore2000*  
+I've documented my projects and the way I approach engineering on my portfolio.
+
+**[Visit my portfolio →](https://ai-engineer-portfolio-sigma-brown.vercel.app/?utm_source=github&utm_medium=profile&utm_campaign=job-search&utm_content=portfolio-link)**
+
+You'll find:
+
+* 🎬 Introduction & project walkthrough
+* 🚀 Project demos
+* 📝 Detailed devlogs
+* 🧠 Engineering decisions
+* ⚙️ System architecture
+* 🔍 Project breakdowns
+* 📫 Direct contact & scheduling
 
 ---
 
-## 🧠 Closing Thought
+# 📫 Connect
 
-> “The future of AI systems is not just generation — it is **structured control over intelligence itself**.”
+* 🌐 **Portfolio:** https://ai-engineer-portfolio-sigma-brown.vercel.app/
+* 💼 **LinkedIn:** https://www.linkedin.com/in/adityamore2k/
+* 🐙 **GitHub:** https://github.com/adityadmore2000
+
+---
+
+> **I enjoy turning ambiguous ideas into well-engineered systems.**
